@@ -2,6 +2,8 @@
 
 Este espaço é destinado para os documentos e as descrições do projeto GitPub, levando em conta desde a engenharia de requisitos e metodologia de desenvolvimento, até a aplicação de padrões arquiteturais de software.
 
+Para visualizar nossa documentação, acesse https://desenho2018-2-gitpub.github.io/docs/
+
 ![logogitpubverde](https://user-images.githubusercontent.com/18370133/44854968-5ba19280-ac40-11e8-9b53-ac2d24449c87.png)
 
 ## Time
